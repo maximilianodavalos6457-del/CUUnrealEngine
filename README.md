@@ -1,2 +1,2 @@
 # CUUnrealEngine
-Espacio para los temas de la clase de programación de videojuegos de CUGDL
+Este proyecto es para los temas de la clase de Programación de videojuegos de CUGDL
